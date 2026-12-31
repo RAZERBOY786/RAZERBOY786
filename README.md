@@ -1,28 +1,37 @@
 <div align="center">
 
-<!-- Claymorphism SVG Header -->
-<img src="./assets/header.svg" alt="Sahil Islam - Full-Stack Mobile Developer" width="100%"/>
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:E8D8C8,50:FAF5EF,100:E8D8C8&height=200&section=header&text=Sahil%20Islam&fontSize=56&fontColor=3B2A1E&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Mobile%20Developer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=64&descSize=18" width="100%"/>
 
-<br/><br/>
+<!-- Animated Tagline -->
+<a href="https://github.com/RAZERBOY786">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=19&duration=3200&pause=1000&color=6B5647&center=true&vCenter=true&width=680&lines=Building+Cross-Platform+Apps+with+React+Native+%26+Expo;Bridging+Machine+Learning+Backends+%26+Clean+Mobile+UI;Computer+Science+Student+%E2%80%A2+Always+Shipping+Something+New" alt="Typing Subtitle"/>
+</a>
+
+<br/>
 
 <!-- Primary Action Pills -->
 <p>
   <a href="mailto:islamsahil752@gmail.com">
-    <img src="https://img.shields.io/badge/Say_Hi-4A3525?style=for-the-badge&logo=gmail&logoColor=F3EAE0" alt="Email"/>
+    <img src="https://img.shields.io/badge/Say_Hi!-4A3525?style=for-the-badge&logo=gmail&logoColor=F3EAE0" alt="Email"/>
   </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sahil-islam-a2b9941b3" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-C49A6C?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"/>
   </a>&nbsp;&nbsp;
   <a href="https://github.com/RAZERBOY786?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_Repos-E8D8C8?style=for-the-badge&logo=github&logoColor=4A3525" alt="Repos"/>
+    <img src="https://img.shields.io/badge/Explore_Repos-E8D8C8?style=for-the-badge&logo=github&logoColor=4A3525" alt="Repositories"/>
   </a>
 </p>
 
-<!-- Subtle Stat Pills -->
+<!-- Profile Stats Row -->
 <p>
-  <img src="https://img.shields.io/github/followers/RAZERBOY786?label=Followers&style=flat-square&color=E8D8C8&labelColor=4A3525&logo=github&logoColor=F3EAE0" alt="Followers"/>&nbsp;
-  <img src="https://img.shields.io/github/stars/RAZERBOY786?style=flat-square&color=E8D8C8&labelColor=4A3525&logo=github&logoColor=F3EAE0" alt="Stars"/>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=RAZERBOY786&style=flat-square&color=C49A6C&labelColor=4A3525&label=Profile+Views" alt="Views"/>
+  <a href="https://github.com/RAZERBOY786?tab=followers">
+    <img src="https://img.shields.io/github/followers/RAZERBOY786?label=Followers&style=flat-square&color=E8D8C8&labelColor=4A3525&logo=github&logoColor=F3EAE0" alt="Followers"/>
+  </a>&nbsp;
+  <a href="https://github.com/RAZERBOY786?tab=repositories">
+    <img src="https://img.shields.io/github/stars/RAZERBOY786?label=Stars&style=flat-square&color=E8D8C8&labelColor=4A3525&logo=github&logoColor=F3EAE0" alt="Total Stars"/>
+  </a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=RAZERBOY786&style=flat-square&color=C49A6C&labelColor=4A3525&label=Profile+Views" alt="Profile Views"/>
 </p>
 
 </div>
@@ -31,88 +40,89 @@
 
 <br/>
 
-## About & Snapshot
+## ☕ About & Snapshot
 
 <table width="100%">
-<tr>
-<td width="58%" valign="top">
+  <tr>
+    <td width="58%" valign="top">
 
-I'm a **Computer Science student** specializing in full-stack mobile architecture and intelligent computing. I love bridging intricate ML backends with clean, responsive mobile interfaces.
+I'm a **Computer Science student** specializing in full-stack mobile architecture and intelligent computing. I love turning intricate ML backends into smooth, tactile, pixel-perfect mobile interfaces.
 
-- **Core Focus:** Cross-platform apps with React Native & Expo Go
-- **AI Integration:** Computer vision, predictive modeling & smart APIs
-- **Philosophy:** Clean, scalable, and well-documented code
-- **Fun Fact:** I debug faster with music looping in the background
+- 📱 **Core Focus:** High-performance cross-platform apps with React Native & Expo Go
+- 🤖 **Applied AI:** Computer vision, predictive modeling & intelligent APIs
+- 💡 **Philosophy:** Clean, scalable, and thoughtfully documented code
+- 🎧 **Fun Fact:** I debug faster with music looping in the background
 
-</td>
-<td width="42%" valign="top">
+    </td>
+    <td width="42%" valign="top">
 
-**Currently**
-- **Building:** React Native + ML mobile tools
-- **Learning:** Edge ML & on-device inference
-- **Open to:** Mobile, CV & dev-tool collabs
-- **Ask about:** React Native, TensorFlow, FastAPI
+**📌 Right Now**
+- 🔭 **Building:** React Native + ML mobile tools
+- 🌱 **Learning:** Edge ML & on-device inference
+- 👯 **Open to:** Mobile, CV & dev-tool collabs
+- 💬 **Ask about:** React Native, TensorFlow, OpenCV, FastAPI
+- ⚡ **Status:** Probably shipping something right now
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table width="100%">
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
 ### [Sahix](https://github.com/RAZERBOY786/Sahix)
-AI assistant built with React Native & Expo featuring multimodal image input, streaming replies, TTS, and multi-key API rotation.
+Conversational AI assistant built with React Native & Expo featuring multimodal image attachments, streaming responses, TTS, and multi-key API rotation.
 
 ![React Native](https://img.shields.io/badge/React_Native-E8D8C8?style=flat-square&logo=react&logoColor=4A3525)
 ![Expo](https://img.shields.io/badge/Expo-E8D8C8?style=flat-square&logo=expo&logoColor=4A3525)
 ![AI](https://img.shields.io/badge/AI_APIs-C49A6C?style=flat-square&logoColor=FFFFFF)
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### [LeafWish](https://github.com/RAZERBOY786/leafwish-)
-CNN-based plant disease detection and treatment recommendation system trained on 20+ classes using TensorFlow & OpenCV.
+CNN-based plant disease detection and treatment recommendation system trained on 20+ plant disease classes using TensorFlow & OpenCV.
 
 ![Python](https://img.shields.io/badge/Python-4A3525?style=flat-square&logo=python&logoColor=F3EAE0)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-C49A6C?style=flat-square&logo=tensorflow&logoColor=FFFFFF)
 ![OpenCV](https://img.shields.io/badge/OpenCV-E8D8C8?style=flat-square&logo=opencv&logoColor=4A3525)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### [SkyPure](https://github.com/RAZERBOY786/SKYPURE)
 Air quality monitoring and AQI forecasting mobile app combining React Native, Python/TensorFlow, Firebase, and live WAQI data.
 
 ![React Native](https://img.shields.io/badge/React_Native-E8D8C8?style=flat-square&logo=react&logoColor=4A3525)
 ![Firebase](https://img.shields.io/badge/Firebase-4A3525?style=flat-square&logo=firebase&logoColor=F3EAE0)
-![ML](https://img.shields.io/badge/Forecasting-C49A6C?style=flat-square&logoColor=FFFFFF)
+![Forecasting](https://img.shields.io/badge/ML_Forecasting-C49A6C?style=flat-square&logoColor=FFFFFF)
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### [Loopify](https://github.com/RAZERBOY786/loopify)
-Cross-platform music streaming app built with React Native (TSX) & Expo, featuring custom autoplay queues and mini-player controls.
+Cross-platform music streaming app built with React Native (TSX) & Expo, featuring custom autoplay queues, mini-player controls, and Firebase.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-E8D8C8?style=flat-square&logo=typescript&logoColor=4A3525)
 ![Expo](https://img.shields.io/badge/Expo-E8D8C8?style=flat-square&logo=expo&logoColor=4A3525)
 ![Firebase](https://img.shields.io/badge/Firebase-4A3525?style=flat-square&logo=firebase&logoColor=F3EAE0)
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
 <div align="center">
 
-## Tech Stack
+## 🧱 Tech Stack
 
 **Mobile & Frontend**  
 ![React Native](https://img.shields.io/badge/React_Native-E8D8C8?style=for-the-badge&logo=react&logoColor=4A3525)
@@ -125,7 +135,7 @@ Cross-platform music streaming app built with React Native (TSX) & Expo, featuri
 ![HTML5](https://img.shields.io/badge/HTML5-E8D8C8?style=for-the-badge&logo=html5&logoColor=4A3525)
 ![CSS3](https://img.shields.io/badge/CSS3-E8D8C8?style=for-the-badge&logo=css3&logoColor=4A3525)
 
-**AI / ML & Data**  
+**AI / ML & Data Science**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-C49A6C?style=for-the-badge&logo=pytorch&logoColor=FFFFFF)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-C49A6C?style=for-the-badge&logo=tensorflow&logoColor=FFFFFF)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-C49A6C?style=for-the-badge&logo=scikit-learn&logoColor=FFFFFF)
@@ -136,6 +146,7 @@ Cross-platform music streaming app built with React Native (TSX) & Expo, featuri
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-C49A6C?style=for-the-badge&logo=matplotlib&logoColor=FFFFFF)
 ![Plotly](https://img.shields.io/badge/Plotly-C49A6C?style=for-the-badge&logo=plotly&logoColor=FFFFFF)
 ![MLflow](https://img.shields.io/badge/MLflow-C49A6C?style=for-the-badge&logo=mlflow&logoColor=FFFFFF)
+![Anaconda](https://img.shields.io/badge/Anaconda-C49A6C?style=for-the-badge&logo=anaconda&logoColor=FFFFFF)
 
 **Backend, Cloud & Databases**  
 ![Node.js](https://img.shields.io/badge/Node.js-4A3525?style=for-the-badge&logo=node.js&logoColor=F3EAE0)
@@ -145,6 +156,8 @@ Cross-platform music streaming app built with React Native (TSX) & Expo, featuri
 ![Java](https://img.shields.io/badge/Java-4A3525?style=for-the-badge&logo=openjdk&logoColor=F3EAE0)
 ![C](https://img.shields.io/badge/C-4A3525?style=for-the-badge&logo=c&logoColor=F3EAE0)
 ![PHP](https://img.shields.io/badge/PHP-4A3525?style=for-the-badge&logo=php&logoColor=F3EAE0)
+![R](https://img.shields.io/badge/R-4A3525?style=for-the-badge&logo=r&logoColor=F3EAE0)
+![JWT](https://img.shields.io/badge/JWT-4A3525?style=for-the-badge&logo=jsonwebtokens&logoColor=F3EAE0)
 ![Firebase](https://img.shields.io/badge/Firebase-4A3525?style=for-the-badge&logo=firebase&logoColor=F3EAE0)
 ![Supabase](https://img.shields.io/badge/Supabase-4A3525?style=for-the-badge&logo=supabase&logoColor=F3EAE0)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4A3525?style=for-the-badge&logo=mongodb&logoColor=F3EAE0)
@@ -154,6 +167,12 @@ Cross-platform music streaming app built with React Native (TSX) & Expo, featuri
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-4A3525?style=for-the-badge&logo=cloudflare&logoColor=F3EAE0)
 ![Vercel](https://img.shields.io/badge/Vercel-4A3525?style=for-the-badge&logo=vercel&logoColor=F3EAE0)
 
+**Design & Tooling**  
+![Figma](https://img.shields.io/badge/Figma-F3EAE0?style=for-the-badge&logo=figma&logoColor=4A3525)
+![Canva](https://img.shields.io/badge/Canva-F3EAE0?style=for-the-badge&logo=canva&logoColor=4A3525)
+![Sketch](https://img.shields.io/badge/Sketch-F3EAE0?style=for-the-badge&logo=sketch&logoColor=4A3525)
+![NPM](https://img.shields.io/badge/NPM-F3EAE0?style=for-the-badge&logo=npm&logoColor=4A3525)
+
 </div>
 
 <br/>
@@ -162,14 +181,22 @@ Cross-platform music streaming app built with React Native (TSX) & Expo, featuri
 
 <div align="center">
 
-## Contribution Activity
+## 🐍 Contribution Activity
 
 <img src="https://raw.githubusercontent.com/RAZERBOY786/RAZERBOY786/output/github-contribution-grid-snake.svg" alt="snake animation" width="90%"/>
 
 <br/><br/>
 
-<sub>Drop a star on a repo you liked — it genuinely makes my day.</sub>
+<details>
+<summary><b>💬 Random dev quote (click to reveal)</b></summary>
+<br/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox_light" alt="Random Dev Quote"/>
+</details>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:E8D8C8,50:F3EAE0,100:E8D8C8&height=80&section=footer&text=Let%27s%20Build%20Something%20Great&fontSize=16&fontColor=6B5647&fontAlignY=58" width="100%"/>
+<br/>
+
+<sub>⭐ Drop a star on a repo you liked — it genuinely makes my day.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:E8D8C8,50:FAF5EF,100:E8D8C8&height=85&section=footer&text=Let%27s%20Build%20Something%20Great&fontSize=17&fontColor=6B5647&fontAlignY=58" width="100%"/>
 
 </div>

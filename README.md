@@ -1,30 +1,26 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-board-dark.svg">
-  <img alt="Sahil Islam: Full-Stack Mobile Developer &amp; ML Enthusiast. A split-flap departures board that clatters into place, spelling the name and listing departures to Sahix, LeafWish, SkyPure, Loopify. Now boarding: Building React Native + ML powered mobile tools and exploring edge ML." src="./assets/departures-board-light.svg" width="100%">
+  <img alt="SAHIL ISLAM : GitHub profile. A split-flap departures board that clatters into place, spelling the name and listing departures to regain, Automated-Number-Plate-Recognition-ANPR-System, Smart-Agriculture, greenonly." src="./assets/departures-board-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Sahil Islam</b><br>Full-Stack Mobile Developer &amp; ML Enthusiast.</p>
-<p align="center"><a href="https://mdsahilji.vercel.app/"><img src="./assets/links/website.svg" alt="mdsahilji.vercel.app" height="28"></a> <a href="mailto:islamsahil752@gmail.com"><img src="./assets/links/email.svg" alt="islamsahil752@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/sahil-islam-a2b9941b3"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+<p align="center"><b>SAHIL ISLAM </b></p>
 
-**Itinerary.** I am a Computer Science student specializing in full-stack mobile architecture and intelligent computing. I love bridging intricate machine learning backends with smooth, responsive mobile interfaces — lately that means shipping cross-platform apps with **React Native**, **Expo**, and **FastAPI**.
-
-**Now boarding:** Building React Native + ML powered mobile tools and exploring edge ML & on-device inference.
 
 #### Timetable
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-timetable-dark.svg">
-  <img alt="Timetable: Sahil Islam's GitHub contribution activity and stats for RAZERBOY786." src="./assets/departures-timetable-light.svg" width="100%">
+  <img alt="Timetable: average contributions per weekday over the last year, busiest on Mondays (6.9 a day). 954 contributions, 84 active days, longest streak 21 days, 0 stars, 1 followers, on GitHub since 2024." src="./assets/departures-timetable-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the board</sub></summary>
 
-- **Departures** are featured repositories. Flight numbers come from your initials (`SI`), **via** is the main language, and **stars** are the stars.
+- **Departures** are featured repositories. Flight numbers come from your initials, **via** is the main language, and **stars** are the stars.
 - **Now boarding** is what you are working on now.
 - **The timetable** is the average number of contributions on each day of the week over the last twelve months; the amber row is the busiest day. On the right is the year in numbers.
 
@@ -34,14 +30,13 @@
 
 #### Departures
 
-- `SI101` **[Sahix](https://github.com/RAZERBOY786/Sahix)** · Conversational AI assistant with multimodal image attachments, streaming replies, TTS, and multi-key API rotation.  
-  <sub>TypeScript · React Native</sub>
-- `SI102` **[LeafWish](https://github.com/RAZERBOY786/leafwish-)** · CNN-based plant disease detection and treatment recommendation system trained on 20+ classes.  
-  <sub>Python · TensorFlow</sub>
-- `SI103` **[SkyPure](https://github.com/RAZERBOY786/SKYPURE)** · Air quality monitoring and AQI forecasting mobile app powered by WAQI data and Firebase.  
-  <sub>TypeScript · Python</sub>
-- `SI104` **[Loopify](https://github.com/RAZERBOY786/loopify)** · Cross-platform music streaming app with custom autoplay queues, mini-player controls, and Firebase.  
-  <sub>TypeScript · Expo</sub>
+- `SI101` **[regain](https://github.com/RAZERBOY786/regain)**  
+  <sub>TypeScript</sub>
+- `SI102` **[Automated-Number-Plate-Recognition-ANPR-System](https://github.com/RAZERBOY786/Automated-Number-Plate-Recognition-ANPR-System)**  
+  <sub>Python</sub>
+- `SI103` **[Smart-Agriculture](https://github.com/RAZERBOY786/Smart-Agriculture)**  
+  <sub>HTML</sub>
+- `SI104` **[greenonly](https://github.com/RAZERBOY786/greenonly)**  
 
 <p align="center">
 <picture>

@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-hero-dark.svg">
-  <img alt="Tiles about SAHIL ISLAM : 954 contributions in the last year on 84 active days, a best streak of 21 days, 0 stars, 1 followers, on GitHub since 2024. Languages: JavaScript 27%, HTML 24%, TypeScript 20%, Python 11%, Jupyter Notebook 10%." src="./assets/bento-hero-light.svg" width="100%">
+  <img alt="Tiles about SAHIL ISLAM : 962 contributions in the last year on 84 active days, a best streak of 21 days, 0 stars, 1 followers, on GitHub since 2024. Languages: JavaScript 27%, HTML 24%, TypeScript 20%, Python 11%, Jupyter Notebook 10%." src="./assets/bento-hero-light.svg" width="100%">
 </picture>
 </p>
 
